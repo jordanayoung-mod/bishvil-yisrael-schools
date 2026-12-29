@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.git
+node_modules
+.next
+supabase
+*.tsbuildinfo
+public/sw.js
+public/offline-assets.json

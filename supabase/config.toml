@@ -1,0 +1,9 @@
+project_id = "bishvil-yisrael"
+
+# Only these keys are pushed; every other remote auth setting is left unchanged.
+[auth]
+enable_anonymous_sign_ins = true
+
+[auth.rate_limit]
+# Per IP address per hour. A whole school can share one Wi-Fi address.
+anonymous_users = 300
